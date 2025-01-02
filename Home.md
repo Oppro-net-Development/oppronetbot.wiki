@@ -1,11 +1,16 @@
 # Inhaltsverzeichnis
-[1] [Einleitung]
-[2] [Commands](https://github.com/Oppro-net-Development/oppronetbot/wiki#commands)
-   [2.1] [Moderation](https://github.com/Oppro-net-Development/oppronetbot/wiki#moderation)
+
+1. [Einleitung](#einleitung)  
+2. [Commands](#commands)  
+   2.1. [Moderation](#moderation)
+
+---
 
 # Einleitung
-Der OPPRO.NET ManagerBot ist ein Discord Bot erstellt von OPPRO.NET Development
 
+**OPPRO.NET ManagerBot** ist ein vielseitiger Discord-Bot, entwickelt von **OPPRO.NET Development**, der eine Reihe von hilfreichen Funktionen zur Servermoderation und Verwaltung bietet. Er wurde speziell für Serveradministratoren und Moderatoren entwickelt, um die Arbeit auf dem Server zu erleichtern. Mit einer Vielzahl von Befehlen ermöglicht der Bot eine effiziente Verwaltung von Benutzern, Kanälen und Nachrichten. Egal ob für kleine Communities oder größere Server, der ManagerBot bietet eine maßgeschneiderte Lösung für die Moderation und das Servermanagement.
+
+---
 
 # Commands
 ### Moderation

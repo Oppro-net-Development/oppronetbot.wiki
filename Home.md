@@ -1,5 +1,10 @@
 # Inhaltsverzeichnis
+[1] [Einleitung]
+[2] [Commands](https://github.com/Oppro-net-Development/oppronetbot/wiki#commands)
+   [2.1] [Moderation](https://github.com/Oppro-net-Development/oppronetbot/wiki#moderation)
 
+# Einleitung
+Der OPPRO.NET ManagerBot ist ein Discord Bot erstellt von OPPRO.NET Development
 
 
 # Commands

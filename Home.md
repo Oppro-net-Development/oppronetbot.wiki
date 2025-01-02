@@ -55,3 +55,26 @@
 | `/notizen create [user] [notiz] ` | Erstelle eine Notiz für einen User |
 | `/notizen view [user]` | Zeige alle Notizen für einen User |
 | `/notizen delete [user]` | Lösche alle Notizen für einen User |
+
+
+# Wie setze ich das alles auf?
+Du kannst den Code auf den GitHub nutzen aber dazu brauchst du ein paar Sachen
+
+1.
+
+Lade dir [PyCharm](https://www.jetbrains.com/pycharm/download/?section=windows) runter.
+
+2.
+Lade dir [Python](https://www.python.org/downloads/) runter
+
+3.
+Lade dir die Sachen runter:
+
+`pip install py-cord`
+dies eine Libray für Discord und ist ein Fork von discord.py
+
+`pip install ezcord`
+lädt ezcord von Codingkeks runter und macht es einfacher zu coden
+
+`pip install aioqlite`
+damit kannst du Datenbanken erstellen

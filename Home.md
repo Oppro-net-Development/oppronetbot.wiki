@@ -41,3 +41,10 @@
 | `/moderation lockdown` | Sperrt alle Kanäle |
 | `/moderation unlockdown` | hebt den Lockdown auf
 |`/moderation slowmode [channel] [seconds]`| setze ein Slowmode |
+
+### Moderation Report
+| Befehl              | Beschreibung                          |
+|---------------------|--------------------------------------|
+| `/set_report_channel [channel]` | Setze einenn Report channel |
+| `/get_report_channel` | bekomme den Report channel |
+| `/report [reason] [user]` | Reportet einen User |

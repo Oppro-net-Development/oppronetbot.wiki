@@ -48,3 +48,10 @@
 | `/set_report_channel [channel]` | Setze einenn Report channel |
 | `/get_report_channel` | bekomme den Report channel |
 | `/report [reason] [user]` | Reportet einen User |
+
+### Moderation Notizen
+| Befehl              | Beschreibung                          |
+|---------------------|--------------------------------------|
+| `/notizen create [user] [notiz] ` | Erstelle eine Notiz für einen User |
+| `/notizen view [user]` | Zeige alle Notizen für einen User |
+| `/notizen delete [user]` | Lösche alle Notizen für einen User |

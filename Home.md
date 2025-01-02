@@ -5,6 +5,15 @@
    2.1. [Moderation](#moderation)
 
 ---
+<h1 align="center">
+    Version V1 Preview!<br>
+</h1>
+
+<h4 align="center">
+    Owner und developer ist <a href="https://github.com/Medicopter117">Medicopter 117</a>
+    <br>
+</h4>
+
 
 # Einleitung
 
